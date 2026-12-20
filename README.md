@@ -44,3 +44,4 @@ Edit `lib/catalog.ts` and add an entry to `PROJECTS`: slug, title, branches, lev
 - No password reset or email; consider GitHub OAuth.
 - Single-node SQLite; move to Postgres to scale horizontally.
 # shipit
+# shipit
